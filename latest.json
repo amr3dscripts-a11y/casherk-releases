@@ -1,1 +1,7 @@
-{"version":0,"url":"","sha256":"","size":0,"notes":""}
+{
+  "version": 49,
+  "notes": "In-app updater (local, needs RELEASE_TOKEN secret to activate): app checks latest.json in public casherk-releases repo, shows what's new, downloads full installer with sha256 check, clean-swap install + temp cleanup; CI publish job creates GitHub release and updates latest.json",
+  "url": "https://github.com/amr3dscripts-a11y/casherk-releases/releases/download/v1.0.49/Casherk-1.0.49.exe",
+  "size": 72527872,
+  "sha256": "fefed241fad0475135b6812bd9a1b5a88cf0000a52a2da2412bc2ca6baca88da"
+}
