@@ -1,7 +1,7 @@
 {
+  "url": "https://github.com/amr3dscripts-a11y/casherk-releases/releases/download/v1.0.51/Casherk-1.0.51.exe",
+  "version": 51,
+  "notes": "Silent auto-install update: download, install silently, and relaunch itself - no installer clicks\r\n\r\nUpdate now runs the jpackage (Inno) installer with /VERYSILENT /SUPPRESSMSGBOXES /NORESTART from a helper batch after the app exits, then relaunches the installed exe automatically. Zero user steps after pressing حدّث دلوقتي.",
   "size": 72486912,
-  "version": 50,
-  "sha256": "12bafd3685f5a069d9fa621fd6762b87d4ef80d8a86adb1a307fb9be4c6101fc",
-  "url": "https://github.com/amr3dscripts-a11y/casherk-releases/releases/download/v1.0.50/Casherk-1.0.50.exe",
-  "notes": "1.0.50 batch: remove manager pairing card from Settings (feature cancelled), remove item-groups section from Settings (groups still editable on the item form), add manual التحقق عن تحديث button in Settings (manager-only)"
+  "sha256": "93dcd755d741e79874a6871505f269a7bfa49211d6961e61f16fa5ec971f76b2"
 }
